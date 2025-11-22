@@ -1,0 +1,483 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		422035052A9E1A24005B3C9D /* UserProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422035042A9E1A24005B3C9D /* UserProvider.swift */; };
+		422035072A9E1D46005B3C9D /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422035062A9E1D46005B3C9D /* CardView.swift */; };
+		422035092A9E2223005B3C9D /* NoCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422035082A9E2223005B3C9D /* NoCardView.swift */; };
+		4220350F2A9E39CB005B3C9D /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4220350E2A9E39CB005B3C9D /* User.swift */; };
+		422035112A9E3F99005B3C9D /* EditUserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422035102A9E3F99005B3C9D /* EditUserModel.swift */; };
+		42D93DDE2AA6664B0098AC73 /* UserData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D93DDD2AA6664B0098AC73 /* UserData.swift */; };
+		787CBA602A938B6800288488 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 787CBA5F2A938B6800288488 /* HomeView.swift */; };
+		787CBA622A938B8900288488 /* CardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 787CBA612A938B8900288488 /* CardViewModel.swift */; };
+		787CBA642A938CB200288488 /* DoarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 787CBA632A938CB200288488 /* DoarView.swift */; };
+		787CBA682A9390FE00288488 /* EstoqueView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 787CBA672A9390FE00288488 /* EstoqueView.swift */; };
+		787CBA6A2A93AB5700288488 /* CalendarioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 787CBA692A93AB5700288488 /* CalendarioView.swift */; };
+		78D008922A9E23FA001CC0AC /* MyDonationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D008912A9E23FA001CC0AC /* MyDonationsView.swift */; };
+		78D008942A9E24CB001CC0AC /* GraphView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D008932A9E24CB001CC0AC /* GraphView.swift */; };
+		78D008982A9E378A001CC0AC /* LocalizationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D008972A9E378A001CC0AC /* LocalizationView.swift */; };
+		C5B1E5812A937EA700AFCB9A /* HemocampApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5B1E5802A937EA700AFCB9A /* HemocampApp.swift */; };
+		C5B1E5832A937EA700AFCB9A /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5B1E5822A937EA700AFCB9A /* MainView.swift */; };
+		C5B1E5852A937EA700AFCB9A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C5B1E5842A937EA700AFCB9A /* Assets.xcassets */; };
+		C5B1E5882A937EA700AFCB9A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C5B1E5872A937EA700AFCB9A /* Preview Assets.xcassets */; };
+		C5B1E58D2A937EA700AFCB9A /* Hemocamp.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C5B1E58B2A937EA700AFCB9A /* Hemocamp.xcdatamodeld */; };
+		C5C59DD42AA2181400F6A103 /* InfoPre.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5C59DCD2AA2181400F6A103 /* InfoPre.swift */; };
+		C5C59DD52AA2181400F6A103 /* EstiloChecklist.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5C59DCE2AA2181400F6A103 /* EstiloChecklist.swift */; };
+		C5C59DD62AA2181400F6A103 /* TaskManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5C59DCF2AA2181400F6A103 /* TaskManager.swift */; };
+		C5C59DD72AA2181400F6A103 /* InformativosOnboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5C59DD02AA2181400F6A103 /* InformativosOnboard.swift */; };
+		C5C59DD82AA2181400F6A103 /* MaternidadeChecklist.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5C59DD12AA2181400F6A103 /* MaternidadeChecklist.swift */; };
+		C5C59DD92AA2181400F6A103 /* DefinitivoChecklist.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5C59DD22AA2181400F6A103 /* DefinitivoChecklist.swift */; };
+		C5C59DDA2AA2181400F6A103 /* SaudeChecklist.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5C59DD32AA2181400F6A103 /* SaudeChecklist.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		422035042A9E1A24005B3C9D /* UserProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProvider.swift; sourceTree = "<group>"; };
+		422035062A9E1D46005B3C9D /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		422035082A9E2223005B3C9D /* NoCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoCardView.swift; sourceTree = "<group>"; };
+		4220350E2A9E39CB005B3C9D /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		422035102A9E3F99005B3C9D /* EditUserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditUserModel.swift; sourceTree = "<group>"; };
+		42D93DDD2AA6664B0098AC73 /* UserData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserData.swift; sourceTree = "<group>"; };
+		787CBA5F2A938B6800288488 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		787CBA612A938B8900288488 /* CardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardViewModel.swift; sourceTree = "<group>"; };
+		787CBA632A938CB200288488 /* DoarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoarView.swift; sourceTree = "<group>"; };
+		787CBA672A9390FE00288488 /* EstoqueView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EstoqueView.swift; sourceTree = "<group>"; };
+		787CBA692A93AB5700288488 /* CalendarioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarioView.swift; sourceTree = "<group>"; };
+		78D008912A9E23FA001CC0AC /* MyDonationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyDonationsView.swift; sourceTree = "<group>"; };
+		78D008932A9E24CB001CC0AC /* GraphView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphView.swift; sourceTree = "<group>"; };
+		78D008972A9E378A001CC0AC /* LocalizationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizationView.swift; sourceTree = "<group>"; };
+		C59CB1B42A962E2D0083B82D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C5B1E57D2A937EA700AFCB9A /* Hemocamp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hemocamp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C5B1E5802A937EA700AFCB9A /* HemocampApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HemocampApp.swift; sourceTree = "<group>"; };
+		C5B1E5822A937EA700AFCB9A /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		C5B1E5842A937EA700AFCB9A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C5B1E5872A937EA700AFCB9A /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		C5B1E58C2A937EA700AFCB9A /* Hemocamp.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Hemocamp.xcdatamodel; sourceTree = "<group>"; };
+		C5C59DCD2AA2181400F6A103 /* InfoPre.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = InfoPre.swift; sourceTree = "<group>"; };
+		C5C59DCE2AA2181400F6A103 /* EstiloChecklist.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EstiloChecklist.swift; sourceTree = "<group>"; };
+		C5C59DCF2AA2181400F6A103 /* TaskManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TaskManager.swift; sourceTree = "<group>"; };
+		C5C59DD02AA2181400F6A103 /* InformativosOnboard.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = InformativosOnboard.swift; sourceTree = "<group>"; };
+		C5C59DD12AA2181400F6A103 /* MaternidadeChecklist.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MaternidadeChecklist.swift; sourceTree = "<group>"; };
+		C5C59DD22AA2181400F6A103 /* DefinitivoChecklist.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DefinitivoChecklist.swift; sourceTree = "<group>"; };
+		C5C59DD32AA2181400F6A103 /* SaudeChecklist.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SaudeChecklist.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C5B1E57A2A937EA600AFCB9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		787CBA652A93902800288488 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				787CBA672A9390FE00288488 /* EstoqueView.swift */,
+				787CBA692A93AB5700288488 /* CalendarioView.swift */,
+				78D008932A9E24CB001CC0AC /* GraphView.swift */,
+				78D008972A9E378A001CC0AC /* LocalizationView.swift */,
+				787CBA5F2A938B6800288488 /* HomeView.swift */,
+				787CBA632A938CB200288488 /* DoarView.swift */,
+				422035062A9E1D46005B3C9D /* CardView.swift */,
+				422035082A9E2223005B3C9D /* NoCardView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		787CBA662A93904000288488 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				787CBA612A938B8900288488 /* CardViewModel.swift */,
+				422035102A9E3F99005B3C9D /* EditUserModel.swift */,
+				78D008912A9E23FA001CC0AC /* MyDonationsView.swift */,
+				422035042A9E1A24005B3C9D /* UserProvider.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		C5B1E5742A937EA600AFCB9A = {
+			isa = PBXGroup;
+			children = (
+				C5B1E57F2A937EA700AFCB9A /* Hemocamp */,
+				C5B1E57E2A937EA700AFCB9A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C5B1E57E2A937EA700AFCB9A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C5B1E57D2A937EA700AFCB9A /* Hemocamp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C5B1E57F2A937EA700AFCB9A /* Hemocamp */ = {
+			isa = PBXGroup;
+			children = (
+				C59CB1B42A962E2D0083B82D /* Info.plist */,
+				C5B1E5822A937EA700AFCB9A /* MainView.swift */,
+				C5C59DCC2AA217D700F6A103 /* Questionario */,
+				787CBA662A93904000288488 /* Components */,
+				787CBA652A93902800288488 /* Views */,
+				C5B1E5802A937EA700AFCB9A /* HemocampApp.swift */,
+				C5B1E5842A937EA700AFCB9A /* Assets.xcassets */,
+				C5B1E58B2A937EA700AFCB9A /* Hemocamp.xcdatamodeld */,
+				4220350E2A9E39CB005B3C9D /* User.swift */,
+				C5B1E5862A937EA700AFCB9A /* Preview Content */,
+			);
+			path = Hemocamp;
+			sourceTree = "<group>";
+		};
+		C5B1E5862A937EA700AFCB9A /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				C5B1E5872A937EA700AFCB9A /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		C5C59DCC2AA217D700F6A103 /* Questionario */ = {
+			isa = PBXGroup;
+			children = (
+				C5C59DD22AA2181400F6A103 /* DefinitivoChecklist.swift */,
+				C5C59DCE2AA2181400F6A103 /* EstiloChecklist.swift */,
+				C5C59DCD2AA2181400F6A103 /* InfoPre.swift */,
+				C5C59DD02AA2181400F6A103 /* InformativosOnboard.swift */,
+				C5C59DD12AA2181400F6A103 /* MaternidadeChecklist.swift */,
+				C5C59DD32AA2181400F6A103 /* SaudeChecklist.swift */,
+				C5C59DCF2AA2181400F6A103 /* TaskManager.swift */,
+				42D93DDD2AA6664B0098AC73 /* UserData.swift */,
+			);
+			path = Questionario;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C5B1E57C2A937EA600AFCB9A /* Hemocamp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C5B1E5902A937EA700AFCB9A /* Build configuration list for PBXNativeTarget "Hemocamp" */;
+			buildPhases = (
+				C5B1E5792A937EA600AFCB9A /* Sources */,
+				C5B1E57A2A937EA600AFCB9A /* Frameworks */,
+				C5B1E57B2A937EA600AFCB9A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Hemocamp;
+			productName = Hemocamp;
+			productReference = C5B1E57D2A937EA700AFCB9A /* Hemocamp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C5B1E5752A937EA600AFCB9A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					C5B1E57C2A937EA600AFCB9A = {
+						CreatedOnToolsVersion = 14.3;
+					};
+				};
+			};
+			buildConfigurationList = C5B1E5782A937EA600AFCB9A /* Build configuration list for PBXProject "Hemocamp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C5B1E5742A937EA600AFCB9A;
+			productRefGroup = C5B1E57E2A937EA700AFCB9A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C5B1E57C2A937EA600AFCB9A /* Hemocamp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C5B1E57B2A937EA600AFCB9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C5B1E5882A937EA700AFCB9A /* Preview Assets.xcassets in Resources */,
+				C5B1E5852A937EA700AFCB9A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C5B1E5792A937EA600AFCB9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				422035112A9E3F99005B3C9D /* EditUserModel.swift in Sources */,
+				C5C59DD42AA2181400F6A103 /* InfoPre.swift in Sources */,
+				C5C59DD72AA2181400F6A103 /* InformativosOnboard.swift in Sources */,
+				4220350F2A9E39CB005B3C9D /* User.swift in Sources */,
+				787CBA602A938B6800288488 /* HomeView.swift in Sources */,
+				422035092A9E2223005B3C9D /* NoCardView.swift in Sources */,
+				42D93DDE2AA6664B0098AC73 /* UserData.swift in Sources */,
+				787CBA642A938CB200288488 /* DoarView.swift in Sources */,
+				C5C59DD92AA2181400F6A103 /* DefinitivoChecklist.swift in Sources */,
+				78D008942A9E24CB001CC0AC /* GraphView.swift in Sources */,
+				C5B1E5832A937EA700AFCB9A /* MainView.swift in Sources */,
+				78D008922A9E23FA001CC0AC /* MyDonationsView.swift in Sources */,
+				C5C59DD82AA2181400F6A103 /* MaternidadeChecklist.swift in Sources */,
+				787CBA622A938B8900288488 /* CardViewModel.swift in Sources */,
+				C5B1E5812A937EA700AFCB9A /* HemocampApp.swift in Sources */,
+				C5C59DD62AA2181400F6A103 /* TaskManager.swift in Sources */,
+				787CBA6A2A93AB5700288488 /* CalendarioView.swift in Sources */,
+				787CBA682A9390FE00288488 /* EstoqueView.swift in Sources */,
+				78D008982A9E378A001CC0AC /* LocalizationView.swift in Sources */,
+				C5B1E58D2A937EA700AFCB9A /* Hemocamp.xcdatamodeld in Sources */,
+				C5C59DDA2AA2181400F6A103 /* SaudeChecklist.swift in Sources */,
+				422035072A9E1D46005B3C9D /* CardView.swift in Sources */,
+				C5C59DD52AA2181400F6A103 /* EstiloChecklist.swift in Sources */,
+				422035052A9E1A24005B3C9D /* UserProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C5B1E58E2A937EA700AFCB9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C5B1E58F2A937EA700AFCB9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C5B1E5912A937EA700AFCB9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Hemocamp/Preview Content\"";
+				DEVELOPMENT_TEAM = YXAD2TUP98;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Hemocamp/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Solicitamos o acesso a camera para escanear sua carteirinha.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.antoniomarcos.Hemocamp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C5B1E5922A937EA700AFCB9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Hemocamp/Preview Content\"";
+				DEVELOPMENT_TEAM = YXAD2TUP98;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Hemocamp/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Solicitamos o acesso a camera para escanear sua carteirinha.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.antoniomarcos.Hemocamp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C5B1E5782A937EA600AFCB9A /* Build configuration list for PBXProject "Hemocamp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C5B1E58E2A937EA700AFCB9A /* Debug */,
+				C5B1E58F2A937EA700AFCB9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C5B1E5902A937EA700AFCB9A /* Build configuration list for PBXNativeTarget "Hemocamp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C5B1E5912A937EA700AFCB9A /* Debug */,
+				C5B1E5922A937EA700AFCB9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		C5B1E58B2A937EA700AFCB9A /* Hemocamp.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C5B1E58C2A937EA700AFCB9A /* Hemocamp.xcdatamodel */,
+			);
+			currentVersion = C5B1E58C2A937EA700AFCB9A /* Hemocamp.xcdatamodel */;
+			path = Hemocamp.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = C5B1E5752A937EA600AFCB9A /* Project object */;
+}
